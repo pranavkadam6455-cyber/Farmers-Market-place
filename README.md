@@ -1,6 +1,6 @@
 # Farmers Market Place — Python, R & SQL Edition
 
-A full-stack direct farm-to-consumer marketplace, inventory management, and agricultural data science platform powered exclusively by **Python (Flask, SQL, Scikit-Learn)** and **R (Statistical Modeling & Analytics)** with **zero JavaScript**.
+A full-stack direct farm-to-consumer marketplace, inventory management, and agricultural data science platform powered exclusively by **Python (Flask, SQL, Scikit-Learn)** and **R (Statistical Modeling & Analytics)** .
 
 ---
 
