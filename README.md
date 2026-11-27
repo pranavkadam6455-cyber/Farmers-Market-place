@@ -6,7 +6,7 @@ A full-stack direct farm-to-consumer marketplace, inventory management, and agri
 
 ## Technology Stack
 
-- **Web Application & Templates**: Python 3.12+, Flask, Jinja2, Pure HTML5 + CSS3 (Zero JS)
+- **Web Application & Templates**: Python 3.12+, Flask, Jinja2, Pure HTML5 + CSS3 
 - **Database**: Standard **SQL** ([schema.sql](schema.sql) for MySQL 8.0 when `MYSQL_PASSWORD` is configured, with automatic local SQL database `farmers_marketplace.db` fallback)
 - **Payments**: Razorpay (UPI / Card / NetBanking / Wallet) with HMAC-SHA256 verification + Cash on Delivery (COD)
 - **Machine Learning & Data Science (Python)**: `ds_pipeline/` (`HistGradientBoostingRegressor`, `RandomForestRegressor`, `Ridge`, K-Means + PCA, SciPy hypothesis testing)
