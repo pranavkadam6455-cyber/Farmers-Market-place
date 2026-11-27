@@ -38,7 +38,6 @@ A full-stack direct farm-to-consumer marketplace, inventory management, and agri
 
 ### 1. Install Python Dependencies
 ```bash
-cd Final-Year-Project-main
 pip install -r requirements.txt
 ```
 
