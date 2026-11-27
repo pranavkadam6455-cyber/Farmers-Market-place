@@ -25,7 +25,6 @@ A full-stack direct farm-to-consumer marketplace, inventory management, and agri
 - `app.py` — Main Flask application and `/api/predict-price` + `/health` endpoints
 - `schema.sql` — Standard MySQL 8.0 / ANSI SQL DDL schema
 - `db.py` — SQL database adapter (MySQL 8.0 via `PyMySQL` or local SQL file), atomic transactions, and catalog seeding
-- `generate_product_images.py` — Pillow-based unique PNG generator ensuring every product has its own distinct image
 - `razorpay_service.py` — Razorpay payment link & HMAC-SHA256 signature verification
 - `ds_pipeline/` — End-to-end Data Science pipeline (`run_pipeline.py`) and benchmarked artifacts
 - `notebooks/agri_price_data_science.ipynb` — Exploratory & predictive modeling storytelling notebook
